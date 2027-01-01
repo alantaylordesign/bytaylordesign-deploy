@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en-US" prefix="og: https://ogp.me/ns#" class="webp no-js">
+<html lang="en-US" prefix="og: https://ogp.me/ns#" class="no-js">
     <head>
         <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -10,12 +10,7 @@
         <!-- <link rel="preconnect" href="https://www.google.com/" crossorigin="" /> -->
         <!-- <link rel="preconnect" href="https://www.gstatic.com/" crossorigin="" /> -->
 
-        <link
-            rel="stylesheet"
-            id="underscores/header-inline.css-css"
-            href="../dist/styles/header-inline.css?v=1"
-            media="all"
-        />
+        <link rel="stylesheet" href="../assets/css/site.css?v=2" />
 
         <!-- Search Engine Optimization by Rank Math - https://s.rankmath.com/home -->
         <title>Featured Projects - Taylor Design</title>
@@ -207,32 +202,6 @@
         </script>
         <!-- /Rank Math WordPress SEO plugin -->
 
-        <noscript
-            ><link
-                rel="stylesheet"
-                id="noscript/underscores/fa.css-css"
-                href="../dist/styles/fa.css?v=1"
-                media="all"
-            />
-        </noscript>
-        <link rel="preload" href="../dist/styles/app.css?v=1" as="style" />
-        <link
-            rel="stylesheet"
-            id="underscores/app.css-css"
-            href="../dist/styles/app.css?v=1"
-            media="print"
-            onload="
-                this.media = 'all';
-                this.onload = null;
-            "
-        />
-        <noscript
-            ><link
-                rel="stylesheet"
-                id="underscores/app.css-css-preload-fallback"
-                href="../dist/styles/app.css?v=1"
-                media="all"
-        /></noscript>
         <link
             rel="icon"
             href="../assets/uploads/cropped-favicon-32x32.png"
@@ -264,7 +233,7 @@
         class="page-template page-template-page-templates page-template-projects page-template-page-templatesprojects-php page page-id-91 no-sidebar"
     >
         <header class="banner">
-            <nav class="navbar navbar--banner navbar-expand-md">
+            <nav class="navbar navbar--banner">
                 <div class="container">
                     <a
                         class="navbar-brand navbar-brand--banner branding"
@@ -328,8 +297,7 @@
                         id="navbar-toggler--banner"
                         class="navbar-toggler navbar-toggler--banner"
                         type="button"
-                        data-bs-toggle="collapse"
-                        data-bs-target="#navbar-nav--banner"
+                        data-collapse
                         aria-controls="navbar-nav--banner"
                         aria-expanded="false"
                         aria-label="Toggle navigation"
@@ -453,7 +421,7 @@
             </div>
             <div class="container">
                 <ul
-                    class="project-nav animated fadeInAndOutOnScroll animated--in-viewport"
+                    class="project-nav fade-on-scroll"
                     data-in-viewport="true"
                 >
                     <li
@@ -486,10 +454,7 @@
                     class="project__anchor project__anchor--piccolina"
                 ></div>
                 <article class="project project--piccolina">
-                    <header
-                        class="project__header animated fadeInAndOutOnScroll animated--in-viewport"
-                        data-in-viewport="false"
-                    >
+                    <header class="project__header fade-on-scroll">
                         <div
                             class="project__hero project-hero project-hero--piccolina"
                         >
@@ -541,7 +506,7 @@
                                         <img
                                             width="750"
                                             height="1306"
-                                            src="../assets/projects-piccolina-hero-main-mobile-4@2x.png"
+                                            src="../assets/uploads/projects-piccolina-hero-main-mobile-4@2x.png"
                                             class="attachment-project-hero-xl@2x size-project-hero-xl@2x webpexpress-processed"
                                             alt=""
                                             loading="lazy"
@@ -638,7 +603,7 @@
                                                     <img
                                                         width="334"
                                                         height="2721"
-                                                        src="../assets/projects-piccolina-hero-main-screen-2@2x.jpg"
+                                                        src="../assets/uploads/projects-piccolina-hero-main-screen-2@2x.jpg"
                                                         class="attachment-project-slide-piccolina-sm@2x size-project-slide-piccolina-sm@2x webpexpress-processed"
                                                         alt=""
                                                         loading="lazy"
@@ -714,7 +679,7 @@
                                         <img
                                             width="2415"
                                             height="2877"
-                                            src="../assets/projects-piccolina-hero-main-4@2x.png"
+                                            src="../assets/uploads/projects-piccolina-hero-main-4@2x.png"
                                             class="attachment-project-hero-xl@2x size-project-hero-xl@2x webpexpress-processed"
                                             alt=""
                                             loading="lazy"
@@ -792,7 +757,7 @@
                                                     <img
                                                         width="1006"
                                                         height="8195"
-                                                        src="../assets/projects-piccolina-hero-main-screen-2@2x.jpg"
+                                                        src="../assets/uploads/projects-piccolina-hero-main-screen-2@2x.jpg"
                                                         class="attachment-project-hero-xl@2x size-project-hero-xl@2x webpexpress-processed"
                                                         alt=""
                                                         loading="lazy"
@@ -847,10 +812,7 @@
                         </div>
                     </header>
                     <div class="project__main">
-                        <div
-                            class="container project__content animated fadeInAndOutOnScroll animated--in-viewport"
-                            data-in-viewport="false"
-                        >
+                        <div class="container project__content fade-on-scroll">
                             <div class="project__meta">
                                 <!-- <div class="project__subtitle">
                         <a
@@ -863,12 +825,12 @@
 
                                 <!-- <ul class="project__technologies">
                         <li class="project__technology">
-                            <span class="project__technology-icon-wrapper" data-bs-toggle="tooltip" data-bs-placement="top" title="Shopify">
+                            <span class="project__technology-icon-wrapper" data-tooltip role="img" title="Shopify">
                                 <i class="project__technology-icon fab fa-shopify"></i>
                             </span>
                         </li>
                         <li class="project__technology">
-                            <span class="project__technology-icon-wrapper" data-bs-toggle="tooltip" data-bs-placement="top" title="e-Commerce">
+                            <span class="project__technology-icon-wrapper" data-tooltip role="img" title="e-Commerce">
                                 <i class="project__technology-icon fas fa-shopping-cart"></i>
                             </span>
                         </li>
@@ -921,49 +883,41 @@
                             id="project-features--piccolina"
                             class="project-features__anchor project-features__anchor--piccolina"
                         ></div>
-                        <div
-                            class="project__features project-features animated fadeInAndOutOnScroll animated--in-viewport"
-                            data-in-viewport="false"
-                        >
+                        <div class="project__features project-features fade-on-scroll">
                             <div class="project-features__main">
                                 <div class="container">
                                     <div
                                         id="project-features__carousel--piccolina"
-                                        class="project-features__carousel carousel slide"
+                                        class="project-features__carousel carousel"
                                     >
                                         <div
                                             class="project-features__carousel-indicators carousel-indicators"
                                         >
                                             <button
                                                 type="button"
-                                                data-bs-target="#project-features__carousel--dak"
-                                                data-bs-slide-to="0"
+                                                data-slide-to="0"
                                                 class="active"
                                                 aria-current="true"
                                                 aria-label="Slide 1"
                                             ></button>
                                             <button
                                                 type="button"
-                                                data-bs-target="#project-features__carousel--dak"
-                                                data-bs-slide-to="1"
+                                                data-slide-to="1"
                                                 aria-label="Slide 2"
                                             ></button>
                                             <button
                                                 type="button"
-                                                data-bs-target="#project-features__carousel--dak"
-                                                data-bs-slide-to="2"
+                                                data-slide-to="2"
                                                 aria-label="Slide 3"
                                             ></button>
                                             <button
                                                 type="button"
-                                                data-bs-target="#project-features__carousel--dak"
-                                                data-bs-slide-to="3"
+                                                data-slide-to="3"
                                                 aria-label="Slide 4"
                                             ></button>
                                             <button
                                                 type="button"
-                                                data-bs-target="#project-features__carousel--dak"
-                                                data-bs-slide-to="4"
+                                                data-slide-to="4"
                                                 aria-label="Slide 5"
                                             ></button>
                                         </div>
@@ -1057,7 +1011,7 @@
                                                                     <img
                                                                         width="1618"
                                                                         height="1047"
-                                                                        src="../assets/projects-piccolina-banner-2.png"
+                                                                        src="../assets/uploads/projects-piccolina-banner-2.png"
                                                                         class="attachment-project-feature-xl@2x size-project-feature-xl@2x webpexpress-processed"
                                                                         alt=""
                                                                         loading="lazy"
@@ -1182,7 +1136,7 @@
                                                                     <img
                                                                         width="971"
                                                                         height="1173"
-                                                                        src="../assets/projects-piccolina-2-mabel-ping-hua-lee-2.png"
+                                                                        src="../assets/uploads/projects-piccolina-2-mabel-ping-hua-lee-2.png"
                                                                         class="attachment-project-feature-xl@2x size-project-feature-xl@2x webpexpress-processed"
                                                                         alt=""
                                                                         loading="lazy"
@@ -1298,7 +1252,7 @@
                                                                     <img
                                                                         width="971"
                                                                         height="1173"
-                                                                        src="../assets/projects-piccolina-4-susan-b-anthony-2.png"
+                                                                        src="../assets/uploads/projects-piccolina-4-susan-b-anthony-2.png"
                                                                         class="attachment-project-feature-xl@2x size-project-feature-xl@2x webpexpress-processed"
                                                                         alt=""
                                                                         loading="lazy"
@@ -1414,7 +1368,7 @@
                                                                     <img
                                                                         width="972"
                                                                         height="1173"
-                                                                        src="../assets/projects-piccolina-3-eleanor-roosevelt-2.png"
+                                                                        src="../assets/uploads/projects-piccolina-3-eleanor-roosevelt-2.png"
                                                                         class="attachment-project-feature-xl@2x size-project-feature-xl@2x webpexpress-processed"
                                                                         alt=""
                                                                         loading="lazy"
@@ -1530,7 +1484,7 @@
                                                                     <img
                                                                         width="971"
                                                                         height="1173"
-                                                                        src="../assets/projects-piccolina-5-harriet-tubman-2.png"
+                                                                        src="../assets/uploads/projects-piccolina-5-harriet-tubman-2.png"
                                                                         class="attachment-project-feature-xl@2x size-project-feature-xl@2x webpexpress-processed"
                                                                         alt=""
                                                                         loading="lazy"
@@ -1585,8 +1539,7 @@
                                             <button
                                                 class="project-features__carousel-control-prev carousel-control-prev"
                                                 type="button"
-                                                data-bs-target="#project-features__carousel--piccolina"
-                                                data-bs-slide="prev"
+                                                data-slide="-1"
                                             >
                                                 <span
                                                     class="carousel-control-prev-icon"
@@ -1600,8 +1553,7 @@
                                             <button
                                                 class="project-features__carousel-control-next carousel-control-next"
                                                 type="button"
-                                                data-bs-target="#project-features__carousel--piccolina"
-                                                data-bs-slide="next"
+                                                data-slide="1"
                                             >
                                                 <span
                                                     class="carousel-control-next-icon"
@@ -1623,10 +1575,7 @@
                     class="project__anchor project__anchor--annecooperlaw"
                 ></div>
                 <article class="project project--annecooperlaw">
-                    <header
-                        class="project__header animated fadeInAndOutOnScroll animated--in-viewport"
-                        data-in-viewport="false"
-                    >
+                    <header class="project__header fade-on-scroll">
                         <div
                             class="project__hero project-hero project-hero--annecooperlaw"
                         >
@@ -1676,7 +1625,7 @@
                                         <img
                                             width="711"
                                             height="1337"
-                                            src="../assets/projects-annecooperlaw-hero-main-mobile-4@2x.png"
+                                            src="../assets/uploads/projects-annecooperlaw-hero-main-mobile-4@2x.png"
                                             class="attachment-project-hero-xl@2x size-project-hero-xl@2x webpexpress-processed"
                                             alt=""
                                             loading="lazy"
@@ -1784,7 +1733,7 @@
                                                     <img
                                                         width="866"
                                                         height="3056"
-                                                        src="../assets/projects-annecooperlaw-hero-main-2-screen-1@2x-866x3056.jpg"
+                                                        src="../assets/uploads/projects-annecooperlaw-hero-main-2-screen-1@2x-866x3056.jpg"
                                                         class="attachment-project-slide-annecooperlaw-xl@2x size-project-slide-annecooperlaw-xl@2x webpexpress-processed"
                                                         alt=""
                                                         loading="lazy"
@@ -1905,7 +1854,7 @@
                                         <img
                                             width="2294"
                                             height="1930"
-                                            src="../assets/projects-annecooperlaw-hero-main-4@2x.png"
+                                            src="../assets/uploads/projects-annecooperlaw-hero-main-4@2x.png"
                                             class="attachment-project-hero-xl@2x size-project-hero-xl@2x webpexpress-processed"
                                             alt=""
                                             loading="lazy"
@@ -2030,7 +1979,7 @@
                                                     <img
                                                         width="456"
                                                         height="1609"
-                                                        src="../assets/projects-annecooperlaw-hero-main-2-screen-1@2x-456x1609.jpg"
+                                                        src="../assets/uploads/projects-annecooperlaw-hero-main-2-screen-1@2x-456x1609.jpg"
                                                         class="attachment-project-slide-annecooperlaw-sm@2x size-project-slide-annecooperlaw-sm@2x webpexpress-processed"
                                                         alt=""
                                                         loading="lazy"
@@ -2099,10 +2048,7 @@
                         </div>
                     </header>
                     <div class="project__main">
-                        <div
-                            class="container project__content animated fadeInAndOutOnScroll animated--in-viewport"
-                            data-in-viewport="false"
-                        >
+                        <div class="container project__content fade-on-scroll">
                             <div class="project__meta">
                                 <h3 class="project__subtitle">
                                     <a
@@ -2118,8 +2064,8 @@
                                     <li class="project__technology">
                                         <span
                                             class="project__technology-icon-wrapper"
-                                            data-bs-toggle="tooltip"
-                                            data-bs-placement="top"
+                                            data-tooltip
+                                            role="img"
                                             aria-label="WordPress"
                                         >
                                             <i
@@ -2130,8 +2076,8 @@
                                     <li class="project__technology">
                                         <span
                                             class="project__technology-icon-wrapper"
-                                            data-bs-toggle="tooltip"
-                                            data-bs-placement="top"
+                                            data-tooltip
+                                            role="img"
                                             aria-label="PHP"
                                         >
                                             <i
@@ -2142,8 +2088,8 @@
                                     <li class="project__technology">
                                         <span
                                             class="project__technology-icon-wrapper"
-                                            data-bs-toggle="tooltip"
-                                            data-bs-placement="top"
+                                            data-tooltip
+                                            role="img"
                                             aria-label="JavaScript"
                                         >
                                             <i
@@ -2154,8 +2100,8 @@
                                     <li class="project__technology">
                                         <span
                                             class="project__technology-icon-wrapper"
-                                            data-bs-toggle="tooltip"
-                                            data-bs-placement="top"
+                                            data-tooltip
+                                            role="img"
                                             aria-label="CSS"
                                         >
                                             <i
@@ -2166,8 +2112,8 @@
                                     <li class="project__technology">
                                         <span
                                             class="project__technology-icon-wrapper"
-                                            data-bs-toggle="tooltip"
-                                            data-bs-placement="top"
+                                            data-tooltip
+                                            role="img"
                                             aria-label="mySql Database"
                                         >
                                             <i
@@ -2207,8 +2153,7 @@
             </div>
             <section
                 id="contact"
-                class="contact paralax-gradient animated fadeInAndOutOnScroll animated--in-viewport"
-                data-in-viewport="false"
+                class="contact paralax-gradient fade-on-scroll"
             >
                 <div class="container">
                     <h2 class="contact__header">Contact</h2>
@@ -2251,10 +2196,7 @@
         </main>
         <footer class="content-info">
             <div class="container">
-                <div
-                    class="content-info__main animated fadeInAndOutOnScroll animated--in-viewport"
-                    data-in-viewport="false"
-                >
+                <div class="content-info__main fade-on-scroll">
                     <!-- <nav class="content-info__nav nav-footer">
             <div id="nav--footer" class="menu-footer-navigation-container">
               <ul id="menu-footer-navigation" class="nav nav--footer">
@@ -2285,29 +2227,16 @@
                     window.scrollTo(0, 0);
                     return false;
                 "
-                ><span class="sr-only">Back to Top</span>
+                ><span class="visually-hidden">Back to Top</span>
                 <i class="fa fa-angle-up sm-up"></i
             ></a>
         </footer>
-        <script
-            defer=""
-            src="../dist/scripts/manifest.js?v=1"
-            id="underscores/manifest.js-js"
-        ></script>
-        <script
-            defer=""
-            src="../dist/scripts/vendor.js?v=1"
-            id="underscores/vendor.js-js"
-        ></script>
-        <script
-            defer=""
-            src="../dist/scripts/fa.js?v=1"
-            id="underscores/fa.js-js"
-        ></script>
-        <script
-            defer=""
-            src="../dist/scripts/app.js?v=1"
-            id="underscores/app.js-js"
-        ></script>
+        <link
+            rel="stylesheet"
+            href="https://use.fontawesome.com/releases/v5.15.4/css/all.css"
+            integrity="sha384-DyZ88mC6Up2uqS4h/KRgHuoeGwBcD4Ng9SiP4dIRy0EXTlnuz47vAwmeGwVChigm"
+            crossorigin="anonymous"
+        />
+        <script defer src="../assets/js/site.js?v=2"></script>
     </body>
 </html>

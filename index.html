@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en-US" prefix="og: https://ogp.me/ns#" class="webp no-js">
+<html lang="en-US" prefix="og: https://ogp.me/ns#" class="no-js">
     <head>
         <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -10,12 +10,7 @@
         <!-- <link rel="preconnect" href="https://www.google.com/" crossorigin="" /> -->
         <!-- <link rel="preconnect" href="https://www.gstatic.com/" crossorigin="" /> -->
 
-        <link
-            rel="stylesheet"
-            id="underscores/header-inline.css-css"
-            href="./dist/styles/header-inline.css?v=1"
-            media="all"
-        />
+        <link rel="stylesheet" href="./assets/css/site.css?v=2" />
 
         <!-- Search Engine Optimization by Rank Math - https://s.rankmath.com/home -->
         <title>Web Design - Web Development - Marketing - Taylor Design</title>
@@ -191,32 +186,6 @@
         </script>
         <!-- /Rank Math WordPress SEO plugin -->
 
-        <noscript
-            ><link
-                rel="stylesheet"
-                id="noscript/underscores/fa.css-css"
-                href="./dist/styles/fa.css?v=1"
-                media="all"
-            />
-        </noscript>
-        <link rel="preload" href="./dist/styles/app.css?v=1" as="style" />
-        <link
-            rel="stylesheet"
-            id="underscores/app.css-css"
-            href="./dist/styles/app.css?v=1"
-            media="print"
-            onload="
-                this.media = 'all';
-                this.onload = null;
-            "
-        />
-        <noscript
-            ><link
-                rel="stylesheet"
-                id="underscores/app.css-css-preload-fallback"
-                href="./dist/styles/app.css?v=1"
-                media="all"
-        /></noscript>
         <link
             rel="icon"
             href="./assets/uploads/cropped-favicon-32x32.png"
@@ -246,7 +215,7 @@
     </head>
     <body class="home page-template-default page page-id-5 no-sidebar">
         <header class="banner">
-            <nav class="navbar navbar--banner navbar-expand-md">
+            <nav class="navbar navbar--banner">
                 <div class="container">
                     <a
                         class="navbar-brand navbar-brand--banner branding"
@@ -310,8 +279,7 @@
                         id="navbar-toggler--banner"
                         class="navbar-toggler navbar-toggler--banner"
                         type="button"
-                        data-bs-toggle="collapse"
-                        data-bs-target="#navbar-nav--banner"
+                        data-collapse
                         aria-controls="navbar-nav--banner"
                         aria-expanded="false"
                         aria-label="Toggle navigation"
@@ -483,17 +451,11 @@
             </div>
             <section id="services" class="services">
                 <div class="container">
-                    <h2
-                        class="services__header animated fadeInAndOutOnScroll animated--in-viewport"
-                        data-in-viewport="false"
-                    >
+                    <h2 class="services__header fade-on-scroll">
                         Our Services
                     </h2>
 
-                    <div
-                        class="services__services animated fadeInAndOutOnScroll animated--in-viewport"
-                        data-in-viewport="false"
-                    >
+                    <div class="services__services fade-on-scroll">
                         <div class="services__service service service--first">
                             <ul class="service__service-list service-list">
                                 <li class="service-list__entry">
@@ -529,10 +491,7 @@
                         </div>
                     </div>
 
-                    <div
-                        class="services__tagline animated fadeInAndOutOnScroll animated--in-viewport"
-                        data-in-viewport="false"
-                    >
+                    <div class="services__tagline fade-on-scroll">
                         <p class="services__tagline-line">
                             Your website should work for you.
                         </p>
@@ -546,8 +505,7 @@
                 <div class="container">
                     <section
                         id="process"
-                        class="process animated fadeInAndOutOnScroll animated--in-viewport"
-                        data-in-viewport="false"
+                        class="process fade-on-scroll"
                     >
                         <h2 class="process__header">Our Process</h2>
                         <ol class="process__step-list process-step-list">
@@ -572,7 +530,7 @@
                                     <img
                                         loading="lazy"
                                         class="process-step__image"
-                                        src="./dist/images/process-icon-introduction.svg"
+                                        src="./assets/images/process-icon-introduction.svg"
                                         width="243"
                                         height="180"
                                         alt="Introduction"
@@ -610,7 +568,7 @@
                                                     started!</strong
                                                 >
                                                 <a
-                                                    class="btn btn-link process-step__cta"
+                                                    class="btn-link process-step__cta"
                                                     href="#contact"
                                                 >
                                                     <i
@@ -627,10 +585,9 @@
 
                                     <div class="process-step__collapse-ctrl">
                                         <button
-                                            class="process-step__collapse-btn btn btn-link collapsed"
+                                            class="process-step__collapse-btn btn-link"
                                             type="button"
-                                            data-bs-toggle="collapse"
-                                            data-bs-target="#collapseProcessIntroduction"
+                                            data-collapse
                                             aria-expanded="false"
                                             aria-controls="collapseProcessIntroduction"
                                         >
@@ -679,7 +636,7 @@
                                     <img
                                         loading="lazy"
                                         class="process-step__image"
-                                        src="./dist/images/process-icon-assessment.svg"
+                                        src="./assets/images/process-icon-assessment.svg"
                                         width="243"
                                         height="180"
                                         alt="Assessment"
@@ -705,10 +662,9 @@
 
                                     <div class="process-step__collapse-ctrl">
                                         <button
-                                            class="process-step__collapse-btn btn btn-link collapsed"
+                                            class="process-step__collapse-btn btn-link"
                                             type="button"
-                                            data-bs-toggle="collapse"
-                                            data-bs-target="#collapseProcessAssessment"
+                                            data-collapse
                                             aria-expanded="false"
                                             aria-controls="collapseProcessAssessment"
                                         >
@@ -747,7 +703,7 @@
                                     <img
                                         loading="lazy"
                                         class="process-step__image process-step__image--project-management"
-                                        src="./dist/images/process-icon-project-management.svg"
+                                        src="./assets/images/process-icon-project-management.svg"
                                         width="243"
                                         height="180"
                                         alt="Project Management"
@@ -791,10 +747,9 @@
 
                                     <div class="process-step__collapse-ctrl">
                                         <button
-                                            class="process-step__collapse-btn btn btn-link collapsed"
+                                            class="process-step__collapse-btn btn-link"
                                             type="button"
-                                            data-bs-toggle="collapse"
-                                            data-bs-target="#collapseProcessProjectManagement"
+                                            data-collapse
                                             aria-expanded="false"
                                             aria-controls="collapseProcessProjectManagement"
                                         >
@@ -823,7 +778,7 @@
                                     <img
                                         loading="lazy"
                                         class="process-step__image process-step__image--visual-design"
-                                        src="./dist/images/process-icon-visual-design.svg"
+                                        src="./assets/images/process-icon-visual-design.svg"
                                         width="243"
                                         height="180"
                                         alt="Visual Design"
@@ -871,10 +826,9 @@
 
                                     <div class="process-step__collapse-ctrl">
                                         <button
-                                            class="process-step__collapse-btn btn btn-link collapsed"
+                                            class="process-step__collapse-btn btn-link"
                                             type="button"
-                                            data-bs-toggle="collapse"
-                                            data-bs-target="#collapseProcessVisualDesign"
+                                            data-collapse
                                             aria-expanded="false"
                                             aria-controls="collapseProcessVisualDesign"
                                         >
@@ -921,7 +875,7 @@
                                     <img
                                         loading="lazy"
                                         class="process-step__image process-step__image--qa"
-                                        src="./dist/images/process-icon-qa.svg"
+                                        src="./assets/images/process-icon-qa.svg"
                                         width="243"
                                         height="180"
                                         alt="Quality Insurance"
@@ -954,10 +908,9 @@
 
                                     <div class="process-step__collapse-ctrl">
                                         <button
-                                            class="process-step__collapse-btn btn btn-link collapsed"
+                                            class="process-step__collapse-btn btn-link"
                                             type="button"
-                                            data-bs-toggle="collapse"
-                                            data-bs-target="#collapseProcessQualityAssurance"
+                                            data-collapse
                                             aria-expanded="false"
                                             aria-controls="collapseProcessQualityAssurance"
                                         >
@@ -986,7 +939,7 @@
                                     <img
                                         loading="lazy"
                                         class="process-step__image process-step__image--consulting"
-                                        src="./dist/images/process-icon-consulting.svg"
+                                        src="./assets/images/process-icon-consulting.svg"
                                         width="243"
                                         height="180"
                                         alt="Consulting"
@@ -1033,10 +986,9 @@
 
                                     <div class="process-step__collapse-ctrl">
                                         <button
-                                            class="process-step__collapse-btn btn btn-link collapsed"
+                                            class="process-step__collapse-btn btn-link"
                                             type="button"
-                                            data-bs-toggle="collapse"
-                                            data-bs-target="#collapseProcessConsulting"
+                                            data-collapse
                                             aria-expanded="false"
                                             aria-controls="collapseProcessConsulting"
                                         >
@@ -1054,10 +1006,7 @@
             </div>
             <section id="about-wrapper" class="about">
                 <div class="container">
-                    <div
-                        class="about__image animated fadeInAndOutOnScroll animated--in-viewport"
-                        data-in-viewport="false"
-                    >
+                    <div class="about__image fade-on-scroll">
                         <picture
                             ><source
                                 srcset="
@@ -1089,7 +1038,7 @@
                             <img
                                 width="2220"
                                 height="1189"
-                                src="./assets/about-image-1.jpg"
+                                src="./assets/uploads/about-image-1.jpg"
                                 class="attachment-content-xl@2x size-content-xl@2x webpexpress-processed"
                                 alt="Images of some of the things that we love."
                                 loading="lazy"
@@ -1123,8 +1072,7 @@
 
                     <div
                         id="about"
-                        class="about__main animated fadeInAndOutOnScroll animated--in-viewport"
-                        data-in-viewport="false"
+                        class="about__main fade-on-scroll"
                     >
                         <h2 class="about__header">About</h2>
 
@@ -1154,10 +1102,7 @@
                         </div>
                     </div>
 
-                    <div
-                        class="about__image animated fadeInAndOutOnScroll animated--in-viewport"
-                        data-in-viewport="false"
-                    >
+                    <div class="about__image fade-on-scroll">
                         <picture
                             ><source
                                 srcset="
@@ -1189,7 +1134,7 @@
                             <img
                                 width="2220"
                                 height="610"
-                                src="./assets/about-image-3.jpg"
+                                src="./assets/uploads/about-image-3.jpg"
                                 class="attachment-content-xl@2x size-content-xl@2x webpexpress-processed"
                                 alt="More images of the things we love."
                                 loading="lazy"
@@ -1224,8 +1169,7 @@
             </section>
             <section
                 id="contact"
-                class="contact paralax-gradient animated fadeInAndOutOnScroll animated--in-viewport"
-                data-in-viewport="false"
+                class="contact paralax-gradient fade-on-scroll"
             >
                 <div class="container">
                     <h2 class="contact__header">Contact</h2>
@@ -1268,10 +1212,7 @@
         </main>
         <footer class="content-info">
             <div class="container">
-                <div
-                    class="content-info__main animated fadeInAndOutOnScroll animated--in-viewport"
-                    data-in-viewport="false"
-                >
+                <div class="content-info__main fade-on-scroll">
                     <!-- <nav class="content-info__nav nav-footer">
             <div id="nav--footer" class="menu-footer-navigation-container">
               <ul id="menu-footer-navigation" class="nav nav--footer">
@@ -1302,29 +1243,16 @@
                     window.scrollTo(0, 0);
                     return false;
                 "
-                ><span class="sr-only">Back to Top</span>
+                ><span class="visually-hidden">Back to Top</span>
                 <i class="fa fa-angle-up sm-up"></i
             ></a>
         </footer>
-        <script
-            defer=""
-            src="./dist/scripts/manifest.js?v=1"
-            id="underscores/manifest.js-js"
-        ></script>
-        <script
-            defer=""
-            src="./dist/scripts/vendor.js?v=1"
-            id="underscores/vendor.js-js"
-        ></script>
-        <script
-            defer=""
-            src="./dist/scripts/fa.js?v=1"
-            id="underscores/fa.js-js"
-        ></script>
-        <script
-            defer=""
-            src="./dist/scripts/app.js?v=1"
-            id="underscores/app.js-js"
-        ></script>
+        <link
+            rel="stylesheet"
+            href="https://use.fontawesome.com/releases/v5.15.4/css/all.css"
+            integrity="sha384-DyZ88mC6Up2uqS4h/KRgHuoeGwBcD4Ng9SiP4dIRy0EXTlnuz47vAwmeGwVChigm"
+            crossorigin="anonymous"
+        />
+        <script defer src="./assets/js/site.js?v=2"></script>
     </body>
 </html>
