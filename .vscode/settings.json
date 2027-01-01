@@ -41,8 +41,8 @@
     },
     "css.lint.emptyRules": "ignore",
     "editor.codeActionsOnSave": {
-        "source.fixAll.eslint": false,
-        "source.fixAll.stylelint": false
+        "source.fixAll.eslint": "never",
+        "source.fixAll.stylelint": "never"
     },
     "javascript.validate.enable": false,
     "php-cs-fixer.exclude": [
