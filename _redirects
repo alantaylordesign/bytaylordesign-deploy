@@ -1,0 +1,3 @@
+# Cloudflare reads this file. Images used to be in /assets/uploads.
+/assets/uploads/hero-poster2.jpg /assets/video/hero-poster2.jpg 301
+/assets/uploads/* /assets/images/:splat 301
