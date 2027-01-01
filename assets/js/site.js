@@ -265,18 +265,6 @@
     );
     onScroll();
 
-    /* Fade sections in and out as they enter and leave the viewport
-     * ---------------------------------------------------------------------- */
-    const fadeObserver = new IntersectionObserver((entries) => {
-        entries.forEach(({ target, isIntersecting }) => {
-            target.classList.toggle('is-visible', isIntersecting);
-        });
-    });
-
-    document
-        .querySelectorAll('.fade-on-scroll')
-        .forEach((element) => fadeObserver.observe(element));
-
     /* Load every slide of a slideshow or carousel just before it comes on screen.
      * Waiting slides are hidden, so lazy loading alone would show them blank.
      * The phone or desktop version that's hidden is never downloaded.

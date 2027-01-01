@@ -449,44 +449,6 @@ button {
     }
 }
 
-/* Fade On Scroll (see site.js) */
-/* -------------------------------------------------------------------------- */
-.js .fade-on-scroll {
-    opacity: 0;
-    transition: opacity 1s ease;
-}
-
-.js .fade-on-scroll.is-visible {
-    opacity: 1;
-}
-
-/* Wipe Animation */
-/* -------------------------------------------------------------------------- */
-@media (min-width: 375px) {
-    .animate-wipe {
-        animation: linearwipe 2s;
-        display: inline-block;
-        overflow: hidden;
-        padding-right: 4px;
-        text-align: left;
-        white-space: nowrap;
-        width: 100%;
-    }
-}
-
-@keyframes linearwipe {
-    0% {
-        border-right: 2px solid #fff;
-        padding-right: 2px;
-        width: 0;
-    }
-
-    99% {
-        border-right: 2px solid #fff;
-        padding-right: 2px;
-    }
-}
-
 /* Navbar */
 /* -------------------------------------------------------------------------- */
 .navbar {
@@ -821,6 +783,13 @@ html[data-stickyheader] .navbar--banner {
 
     .hero-content__description {
         padding: 0.625rem 0.875rem 0.875rem;
+    }
+
+    /* inline-block with hidden overflow keeps a little space below the line. */
+    .hero-content__title-secondary {
+        display: inline-block;
+        overflow: hidden;
+        white-space: nowrap;
     }
 
     .hero-content__mobile-new-line {
