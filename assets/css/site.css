@@ -860,26 +860,26 @@ html[data-stickyheader] .navbar--banner {
     }
 }
 
-.page-template-projects .subpage-hero__inner {
+.page-projects .subpage-hero__inner {
     background-image: url('../images/project-blob.svg');
     margin-bottom: -15.3125rem;
     padding-bottom: 17.1875rem;
 }
 
 @media (min-width: 360px) {
-    .page-template-projects .subpage-hero__inner {
+    .page-projects .subpage-hero__inner {
         --hero-bg-offset: 100px;
     }
 }
 
 @media (min-width: 576px) {
-    .page-template-projects .subpage-hero__inner {
+    .page-projects .subpage-hero__inner {
         --hero-bg-offset: 115px;
     }
 }
 
 @media (min-width: 768px) {
-    .page-template-projects .subpage-hero__inner {
+    .page-projects .subpage-hero__inner {
         --hero-bg-offset: 70px;
     }
 }
@@ -889,7 +889,7 @@ html[data-stickyheader] .navbar--banner {
         padding-top: 8.75rem;
     }
 
-    .page-template-projects .subpage-hero__inner {
+    .page-projects .subpage-hero__inner {
         --hero-bg-offset: -10px;
     }
 }
