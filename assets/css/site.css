@@ -15,7 +15,7 @@
     font-family: komet;
     font-style: normal;
     font-weight: 400;
-    src: url('../fonts/komet/komet-400.woff2?v=1') format('woff2');
+    src: url('../fonts/komet/komet-400.woff2?v=2') format('woff2');
 }
 
 @font-face {
@@ -23,7 +23,7 @@
     font-family: komet;
     font-style: italic;
     font-weight: 400;
-    src: url('../fonts/komet/komet-400i.woff2?v=1') format('woff2');
+    src: url('../fonts/komet/komet-400i.woff2?v=2') format('woff2');
 }
 
 @font-face {
@@ -31,7 +31,7 @@
     font-family: komet;
     font-style: normal;
     font-weight: 500;
-    src: url('../fonts/komet/komet-500.woff2?v=1') format('woff2');
+    src: url('../fonts/komet/komet-500.woff2?v=2') format('woff2');
 }
 
 @font-face {
@@ -39,16 +39,15 @@
     font-family: komet;
     font-style: italic;
     font-weight: 500;
-    src: url('../fonts/komet/komet-500i.woff2?v=1') format('woff2');
+    src: url('../fonts/komet/komet-500i.woff2?v=2') format('woff2');
 }
 
-/* The two 700 files are named backwards: komet-700i is upright, komet-700 is italic. */
 @font-face {
     font-display: swap;
     font-family: komet;
     font-style: normal;
     font-weight: 700;
-    src: url('../fonts/komet/komet-700i.woff2?v=1') format('woff2');
+    src: url('../fonts/komet/komet-700.woff2?v=2') format('woff2');
 }
 
 @font-face {
@@ -56,7 +55,7 @@
     font-family: komet;
     font-style: italic;
     font-weight: 700;
-    src: url('../fonts/komet/komet-700.woff2?v=1') format('woff2');
+    src: url('../fonts/komet/komet-700i.woff2?v=2') format('woff2');
 }
 
 /* ==========================================================================
