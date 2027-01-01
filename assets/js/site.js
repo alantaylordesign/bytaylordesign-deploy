@@ -75,7 +75,10 @@
     /* Carousel
      *
      * Buttons inside .carousel: data-slide="-1|1" or data-slide-to="index"
+     * Below 992px the slides can also be swiped.
      * ---------------------------------------------------------------------- */
+    const desktop = window.matchMedia('(min-width: 992px)');
+
     document.querySelectorAll('.carousel').forEach((carousel) => {
         const items = [...carousel.querySelectorAll('.carousel-item')];
         const dots = [...carousel.querySelectorAll('[data-slide-to]')];
@@ -83,40 +86,65 @@
             item.classList.contains('active')
         );
         let moving = false;
+        let drag = null;
 
-        async function show(index, direction = Math.sign(index - current)) {
-            const next = (index + items.length) % items.length;
+        const wrap = (index) => (index + items.length) % items.length;
+
+        // Positions are percentages of the slide's width.
+        const place = (item, x) => {
+            item.style.transform = x === null ? '' : `translateX(${x}%)`;
+        };
+
+        const slide = (item, from, to, options) => {
+            place(item, null);
+
+            return item.animate(
+                {
+                    transform: [`translateX(${from}%)`, `translateX(${to}%)`],
+                },
+                options
+            ).finished;
+        };
+
+        // Move to the slide at `index`, or back to the current one if `cancel`
+        // is set. `offset` is how far the current slide was already dragged.
+        async function show(
+            index,
+            direction = Math.sign(index - current),
+            { offset = 0, cancel = false, ms = 600, easing = 'ease-in-out' } = {}
+        ) {
+            const next = wrap(index);
 
             if (moving || next === current) {
                 return;
             }
 
-            const slide = (item, from, to) =>
-                item.animate(
-                    {
-                        transform: [
-                            `translateX(${from}%)`,
-                            `translateX(${to}%)`,
-                        ],
-                    },
-                    { duration: duration(600), easing: 'ease-in-out' }
-                ).finished;
+            const from = items[current];
+            const to = items[next];
+            const end = cancel ? 0 : -100 * direction;
+            const options = { duration: duration(ms), easing };
 
-            const previous = current;
-            current = next;
             moving = true;
 
-            dots.forEach((dot, i) => {
-                dot.classList.toggle('active', i === next);
-                dot.setAttribute('aria-current', i === next);
-            });
+            if (!cancel) {
+                current = next;
+                dots.forEach((dot, i) => {
+                    dot.classList.toggle('active', i === next);
+                    dot.setAttribute('aria-current', i === next);
+                });
+            }
 
-            items[next].classList.add('active');
+            to.classList.add('active');
             await Promise.all([
-                slide(items[previous], 0, -100 * direction),
-                slide(items[next], 100 * direction, 0),
+                slide(from, offset, end, options),
+                slide(
+                    to,
+                    offset + 100 * direction,
+                    end + 100 * direction,
+                    options
+                ),
             ]);
-            items[previous].classList.remove('active');
+            (cancel ? to : from).classList.remove('active');
             moving = false;
         }
 
@@ -137,25 +165,76 @@
             if (key === 'ArrowRight') step(1);
         });
 
-        let touchX = 0;
-        carousel.addEventListener(
-            'touchstart',
-            (event) => {
-                touchX = event.changedTouches[0].clientX;
-            },
-            { passive: true }
-        );
-        carousel.addEventListener(
-            'touchend',
-            (event) => {
-                const distance = event.changedTouches[0].clientX - touchX;
+        // Swiping. Vertical swipes still scroll the page (see touch-action).
+        carousel.addEventListener('pointerdown', (event) => {
+            if (
+                desktop.matches ||
+                moving ||
+                !event.isPrimary ||
+                event.button !== 0 ||
+                items.length < 2
+            ) {
+                return;
+            }
 
-                if (Math.abs(distance) > 40) {
-                    step(-Math.sign(distance));
-                }
-            },
-            { passive: true }
-        );
+            drag = { x: event.clientX, time: event.timeStamp, active: false };
+        });
+
+        carousel.addEventListener('pointermove', (event) => {
+            if (!drag) return;
+
+            const distance = event.clientX - drag.x;
+
+            if (!drag.active) {
+                if (Math.abs(distance) < 8) return;
+
+                drag.active = true;
+                drag.width = items[current].offsetWidth;
+                carousel.setPointerCapture(event.pointerId);
+            }
+
+            const direction = distance < 0 ? 1 : -1;
+            const next = wrap(current + direction);
+
+            drag.direction = direction;
+            drag.offset = Math.max(
+                -100,
+                Math.min(100, (distance / drag.width) * 100)
+            );
+
+            items.forEach((item, i) => {
+                item.classList.toggle('active', i === current || i === next);
+            });
+            place(items[current], drag.offset);
+            place(items[next], drag.offset + 100 * direction);
+        });
+
+        const endDrag = (event) => {
+            const swipe = drag;
+            drag = null;
+
+            if (!swipe?.active) return;
+
+            // Change slides after a quick flick or a long enough drag.
+            const distance = (Math.abs(swipe.offset) / 100) * swipe.width;
+            const flick = distance > 15 && event.timeStamp - swipe.time < 300;
+            const far = Math.abs(swipe.offset) > 25;
+
+            show(current + swipe.direction, swipe.direction, {
+                offset: swipe.offset,
+                cancel: event.type === 'pointercancel' || !(far || flick),
+                ms: 300,
+                easing: 'ease-out',
+            });
+        };
+
+        carousel.addEventListener('pointerup', endDrag);
+        carousel.addEventListener('pointercancel', endDrag);
+
+        // Stop the browser from dragging the image itself.
+        carousel.addEventListener('dragstart', (event) => {
+            event.preventDefault();
+        });
     });
 
     /* Sticky header and the contact section's gradient
@@ -198,8 +277,8 @@
         .querySelectorAll('.fade-on-scroll')
         .forEach((element) => fadeObserver.observe(element));
 
-    /* Load every slide of a slideshow just before it comes on screen. Slides wait
-     * outside the visible frame, so lazy loading alone would show them blank.
+    /* Load every slide of a slideshow or carousel just before it comes on screen.
+     * Waiting slides are hidden, so lazy loading alone would show them blank.
      * The phone or desktop version that's hidden is never downloaded.
      * ---------------------------------------------------------------------- */
     const slideshowObserver = new IntersectionObserver(
@@ -217,7 +296,7 @@
     );
 
     document
-        .querySelectorAll('.project-hero-slideshow')
+        .querySelectorAll('.project-hero-slideshow, .carousel')
         .forEach((element) => slideshowObserver.observe(element));
 
     /* Keep the copyright year current
