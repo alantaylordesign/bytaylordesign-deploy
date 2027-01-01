@@ -10,6 +10,20 @@
         <!-- <link rel="preconnect" href="https://www.google.com/" crossorigin="" /> -->
         <!-- <link rel="preconnect" href="https://www.gstatic.com/" crossorigin="" /> -->
 
+        <link
+            rel="preload"
+            href="./assets/fonts/komet/komet-400.woff2"
+            as="font"
+            type="font/woff2"
+            crossorigin
+        />
+        <link
+            rel="preload"
+            href="./assets/fonts/komet/komet-500.woff2"
+            as="font"
+            type="font/woff2"
+            crossorigin
+        />
         <link rel="stylesheet" href="./assets/css/site.css?v=2" />
 
         <!-- Search Engine Optimization by Rank Math - https://s.rankmath.com/home -->
@@ -404,13 +418,16 @@
                     playsinline=""
                     poster="./assets/uploads/hero-poster2.jpg"
                 >
+                    <!-- Phones and visitors who prefer reduced motion only get the poster. -->
                     <source
                         src="./assets/uploads/hero2-crossfaded-1080-38crf-30s.webm"
                         type="video/webm;codecs=vp9"
+                        media="(min-width: 768px) and (prefers-reduced-motion: no-preference)"
                     />
                     <source
                         src="./assets/uploads/hero2-crossfaded-720-23crf-30s.mp4"
                         type="video/mp4"
+                        media="(min-width: 768px) and (prefers-reduced-motion: no-preference)"
                     />
                 </video>
                 <div class="hero__video-overlay"></div>
@@ -875,7 +892,7 @@
                                         src="./assets/images/process-icon-qa.svg"
                                         width="243"
                                         height="180"
-                                        alt="Quality Insurance"
+                                        alt="Quality Assurance"
                                     />
 
                                     <div
@@ -1158,7 +1175,7 @@
           </nav> -->
 
                     <div class="content-info__copyright copyright">
-                        © 2022 Taylor Design LLC
+                        © <span data-year>2026</span> Taylor Design LLC
                     </div>
                 </div>
             </div>

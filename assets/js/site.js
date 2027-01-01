@@ -198,6 +198,34 @@
         .querySelectorAll('.fade-on-scroll')
         .forEach((element) => fadeObserver.observe(element));
 
+    /* Load every slide of a slideshow just before it comes on screen. Slides wait
+     * outside the visible frame, so lazy loading alone would show them blank.
+     * The phone or desktop version that's hidden is never downloaded.
+     * ---------------------------------------------------------------------- */
+    const slideshowObserver = new IntersectionObserver(
+        (entries) => {
+            entries.forEach(({ target, isIntersecting }) => {
+                if (!isIntersecting) return;
+
+                target.querySelectorAll('img').forEach((image) => {
+                    image.loading = 'eager';
+                });
+                slideshowObserver.unobserve(target);
+            });
+        },
+        { rootMargin: '600px' }
+    );
+
+    document
+        .querySelectorAll('.project-hero-slideshow')
+        .forEach((element) => slideshowObserver.observe(element));
+
+    /* Keep the copyright year current
+     * ---------------------------------------------------------------------- */
+    document.querySelectorAll('[data-year]').forEach((element) => {
+        element.textContent = new Date().getFullYear();
+    });
+
     /* Scroll the long project screenshots, only while they're on screen
      * ---------------------------------------------------------------------- */
     const SCROLL_SPEED = 65; // pixels per second
