@@ -15,7 +15,7 @@
     font-family: komet;
     font-style: normal;
     font-weight: 400;
-    src: url('../fonts/komet/komet-400.woff2') format('woff2');
+    src: url('../fonts/komet/komet-400.woff2?v=1') format('woff2');
 }
 
 @font-face {
@@ -23,7 +23,7 @@
     font-family: komet;
     font-style: italic;
     font-weight: 400;
-    src: url('../fonts/komet/komet-400i.woff2') format('woff2');
+    src: url('../fonts/komet/komet-400i.woff2?v=1') format('woff2');
 }
 
 @font-face {
@@ -31,7 +31,7 @@
     font-family: komet;
     font-style: normal;
     font-weight: 500;
-    src: url('../fonts/komet/komet-500.woff2') format('woff2');
+    src: url('../fonts/komet/komet-500.woff2?v=1') format('woff2');
 }
 
 @font-face {
@@ -39,7 +39,7 @@
     font-family: komet;
     font-style: italic;
     font-weight: 500;
-    src: url('../fonts/komet/komet-500i.woff2') format('woff2');
+    src: url('../fonts/komet/komet-500i.woff2?v=1') format('woff2');
 }
 
 /* The two 700 files are named backwards: komet-700i is upright, komet-700 is italic. */
@@ -48,7 +48,7 @@
     font-family: komet;
     font-style: normal;
     font-weight: 700;
-    src: url('../fonts/komet/komet-700i.woff2') format('woff2');
+    src: url('../fonts/komet/komet-700i.woff2?v=1') format('woff2');
 }
 
 @font-face {
@@ -56,7 +56,7 @@
     font-family: komet;
     font-style: italic;
     font-weight: 700;
-    src: url('../fonts/komet/komet-700.woff2') format('woff2');
+    src: url('../fonts/komet/komet-700.woff2?v=1') format('woff2');
 }
 
 /* ==========================================================================
@@ -883,12 +883,12 @@ html[data-stickyheader] .navbar--banner {
 /* Subpage Hero */
 /* -------------------------------------------------------------------------- */
 .subpage-hero {
-    background: url('../images/process-wrapper-bg.jpg.webp');
+    background: url('../images/process-wrapper-bg.jpg.webp?v=1');
 }
 
 .subpage-hero__inner {
     --hero-bg-offset: -10px;
-    background: url('../images/project-blob-2.svg') no-repeat left -20px bottom var(--hero-bg-offset) / 125% auto;
+    background: url('../images/project-blob-2.svg?v=1') no-repeat left -20px bottom var(--hero-bg-offset) / 125% auto;
     padding-bottom: 4.6875rem;
     padding-top: 5.625rem;
 }
@@ -901,7 +901,7 @@ html[data-stickyheader] .navbar--banner {
 }
 
 .page-projects .subpage-hero__inner {
-    background-image: url('../images/project-blob.svg');
+    background-image: url('../images/project-blob.svg?v=1');
     margin-bottom: -15.3125rem;
     padding-bottom: 17.1875rem;
 }
@@ -1086,7 +1086,7 @@ html[data-stickyheader] .navbar--banner {
             transparent var(--process-wrapper-height),
             transparent
         ),
-        url('../images/process-wrapper-bg.jpg.webp') repeat 0 0;
+        url('../images/process-wrapper-bg.jpg.webp?v=1') repeat 0 0;
     padding: calc(var(--grid-gutter-width) * 2.33) 0;
     position: relative;
 }
@@ -1393,7 +1393,7 @@ html[data-stickyheader] .navbar--banner {
 /* -------------------------------------------------------------------------- */
 .project-wrapper {
     background: #f3f1ee repeat 0 0;
-    background-image: url('../images/process-wrapper-bg.jpg.webp');
+    background-image: url('../images/process-wrapper-bg.jpg.webp?v=1');
     padding: 0;
 }
 
@@ -1586,7 +1586,7 @@ html[data-stickyheader] .navbar--banner {
     --project-alt-bgcolor: #ff9292;
     background: linear-gradient(180deg, var(--body-bg) calc(100% - 12.5rem), transparent 50%, transparent)
             no-repeat 0 0 / auto auto,
-        url('../images/project-blob.svg') no-repeat left -700px bottom -10px/600% auto;
+        url('../images/project-blob.svg?v=1') no-repeat left -700px bottom -10px/600% auto;
     padding-bottom: 12.5rem;
     padding-top: 1px;
 }
@@ -1595,7 +1595,7 @@ html[data-stickyheader] .navbar--banner {
     .project--piccolina {
         background: linear-gradient(180deg, var(--body-bg) calc(100% - 18.75rem), transparent 50%, transparent)
                 no-repeat 0 0 / auto auto,
-            url('../images/project-blob.svg') no-repeat left -200px bottom -10px/200% auto;
+            url('../images/project-blob.svg?v=1') no-repeat left -200px bottom -10px/200% auto;
         padding-bottom: 18.75rem;
     }
 }
@@ -1775,7 +1775,7 @@ html[data-stickyheader] .navbar--banner {
 
 .project-hero--piccolina::before {
     background: #f3f1ee repeat 0 0;
-    background-image: url('../images/process-wrapper-bg.jpg.webp');
+    background-image: url('../images/process-wrapper-bg.jpg.webp?v=1');
     bottom: 100%;
     content: '';
     height: 21%;
@@ -2133,15 +2133,15 @@ html[data-stickyheader] .navbar--banner {
 }
 
 .project-nav__entry--dak .project-nav__link::before {
-    background-image: url('../images/project-nav-dak.png.webp');
+    background-image: url('../images/project-nav-dak.png.webp?v=1');
 }
 
 .project-nav__entry--piccolina .project-nav__link::before {
-    background-image: url('../images/project-nav-piccolina.png.webp');
+    background-image: url('../images/project-nav-piccolina.png.webp?v=1');
 }
 
 .project-nav__entry--annecooperlaw .project-nav__link::before {
-    background-image: url('../images/project-nav-annecooperlaw.svg');
+    background-image: url('../images/project-nav-annecooperlaw.svg?v=1');
 }
 
 @media (min-width: 768px) {

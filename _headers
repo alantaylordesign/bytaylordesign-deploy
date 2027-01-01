@@ -1,0 +1,5 @@
+# Cloudflare reads this file to set browser caching.
+# Browsers keep everything in /assets for one year without rechecking, so a
+# changed file needs a new URL: bump its ?v= number or give it a new name.
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
