@@ -534,13 +534,27 @@ button {
 }
 
 .navbar-toggler {
+    align-items: center;
     background: none;
     border: 1px solid rgba(0, 0, 0, 0.1);
     border-radius: 4px;
     color: rgba(0, 0, 0, 0.55);
+    display: flex;
+    flex-shrink: 0;
     font-size: 1.25rem;
+    height: 44px;
+    justify-content: center;
     line-height: 1;
-    padding: 0.25rem 0.75rem;
+    padding: 0;
+    position: relative;
+    width: 44px;
+}
+
+/* Extends the clickable area to 48x48: 2px past each edge, plus the 1px border. */
+.navbar-toggler::before {
+    content: "";
+    inset: -3px;
+    position: absolute;
 }
 
 @media (min-width: 768px) {
