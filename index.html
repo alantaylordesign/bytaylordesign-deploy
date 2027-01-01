@@ -19,7 +19,7 @@
             type="font/woff2"
             crossorigin
         />
-        <link rel="stylesheet" href="./assets/css/site.css?v=3" />
+        <link rel="stylesheet" href="./assets/css/site.css?v=4" />
 
         <title>Web Design - Web Development - Marketing - Taylor Design</title>
         <meta
@@ -43,7 +43,7 @@
         />
         <meta property="og:url" content="https://bytaylordesign.com/" />
         <meta property="og:site_name" content="Taylor Design" />
-        <meta property="og:image" content="https://bytaylordesign.com/assets/uploads/og.png" />
+        <meta property="og:image" content="https://bytaylordesign.com/assets/images/og.png" />
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="630" />
         <meta property="og:image:alt" content="web development" />
@@ -59,7 +59,7 @@
         />
         <meta name="twitter:site" content="@ByTaylorDesign" />
         <meta name="twitter:creator" content="@ByTaylorDesign" />
-        <meta name="twitter:image" content="https://bytaylordesign.com/assets/uploads/og.png" />
+        <meta name="twitter:image" content="https://bytaylordesign.com/assets/images/og.png" />
         <script type="application/ld+json">
             {
                 "@context": "https://schema.org",
@@ -91,8 +91,8 @@
                         "logo": {
                             "@type": "ImageObject",
                             "@id": "https://bytaylordesign.com/#logo",
-                            "url": "https://bytaylordesign.com/assets/uploads/favicon.png",
-                            "contentUrl": "https://bytaylordesign.com/assets/uploads/favicon.png",
+                            "url": "https://bytaylordesign.com/assets/images/favicon.png",
+                            "contentUrl": "https://bytaylordesign.com/assets/images/favicon.png",
                             "caption": "Taylor Design LLC",
                             "inLanguage": "en-US",
                             "width": "512",
@@ -121,8 +121,8 @@
                     },
                     {
                         "@type": "ImageObject",
-                        "@id": "https://bytaylordesign.com/assets/uploads/og.png",
-                        "url": "https://bytaylordesign.com/assets/uploads/og.png",
+                        "@id": "https://bytaylordesign.com/assets/images/og.png",
+                        "url": "https://bytaylordesign.com/assets/images/og.png",
                         "width": "1200",
                         "height": "630",
                         "inLanguage": "en-US"
@@ -139,7 +139,7 @@
                             "@id": "https://bytaylordesign.com/#website"
                         },
                         "primaryImageOfPage": {
-                            "@id": "https://bytaylordesign.com/assets/uploads/og.png"
+                            "@id": "https://bytaylordesign.com/assets/images/og.png"
                         },
                         "inLanguage": "en-US"
                     }
@@ -149,17 +149,17 @@
 
         <link
             rel="icon"
-            href="./assets/uploads/cropped-favicon-32x32.png"
+            href="./assets/images/cropped-favicon-32x32.png"
             sizes="32x32"
         />
         <link
             rel="icon"
-            href="./assets/uploads/cropped-favicon-192x192.png"
+            href="./assets/images/cropped-favicon-192x192.png"
             sizes="192x192"
         />
         <link
             rel="apple-touch-icon"
-            href="./assets/uploads/cropped-favicon-180x180.png"
+            href="./assets/images/cropped-favicon-180x180.png"
         />
         <script>
             (function () {
@@ -305,16 +305,16 @@
                     muted=""
                     loop=""
                     playsinline=""
-                    poster="./assets/uploads/hero-poster2.jpg"
+                    poster="./assets/video/hero-poster2.jpg.webp"
                 >
                     <!-- Phones and visitors who prefer reduced motion only get the poster. -->
                     <source
-                        src="./assets/uploads/hero2-crossfaded-1080-38crf-30s.webm"
+                        src="./assets/video/hero2-crossfaded-1080-38crf-30s.webm"
                         type="video/webm;codecs=vp9"
                         media="(min-width: 768px) and (prefers-reduced-motion: no-preference)"
                     />
                     <source
-                        src="./assets/uploads/hero2-crossfaded-720-23crf-30s.mp4"
+                        src="./assets/video/hero2-crossfaded-720-23crf-30s.mp4"
                         type="video/mp4"
                         media="(min-width: 768px) and (prefers-reduced-motion: no-preference)"
                     />
@@ -910,32 +910,21 @@
             <section id="about-wrapper" class="about">
                 <div class="container">
                     <div class="about__image fade-on-scroll">
-                        <picture
-                            ><source
-                                srcset="
-                                    ./assets/uploads/about-image-1-349x187.jpg.webp 349w,
-                                    ./assets/uploads/about-image-1-768x411.jpg.webp 768w,
-                                    ./assets/uploads/about-image-1-1210x648.jpg.webp 1210w,
-                                    ./assets/uploads/about-image-1-1536x823.jpg.webp 1536w,
-                                    ./assets/uploads/about-image-1.jpg.webp 2220w
-                                "
-                                sizes="(max-width: 2220px) 100vw, 2220px"
-                                type="image/webp" />
-                            <img
-                                width="2220"
-                                height="1189"
-                                src="./assets/uploads/about-image-1.jpg"
-                                alt="Images of some of the things that we love."
-                                loading="lazy"
-                                srcset="
-                                    ./assets/uploads/about-image-1-349x187.jpg 349w,
-                                    ./assets/uploads/about-image-1-768x411.jpg 768w,
-                                    ./assets/uploads/about-image-1-1210x648.jpg 1210w,
-                                    ./assets/uploads/about-image-1-1536x823.jpg 1536w,
-                                    ./assets/uploads/about-image-1.jpg 2220w
-                                "
-                                sizes="(max-width: 2220px) 100vw, 2220px"
-                        /></picture>
+                        <img
+                            width="2220"
+                            height="1189"
+                            src="./assets/images/about-image-1.jpg.webp"
+                            alt="Images of some of the things that we love."
+                            loading="lazy"
+                            srcset="
+                                ./assets/images/about-image-1-349x187.jpg.webp 349w,
+                                ./assets/images/about-image-1-768x411.jpg.webp 768w,
+                                ./assets/images/about-image-1-1210x648.jpg.webp 1210w,
+                                ./assets/images/about-image-1-1536x823.jpg.webp 1536w,
+                                ./assets/images/about-image-1.jpg.webp 2220w
+                            "
+                            sizes="(max-width: 2220px) 100vw, 2220px"
+                        />
                     </div>
 
                     <div
@@ -969,32 +958,21 @@
                     </div>
 
                     <div class="about__image fade-on-scroll">
-                        <picture
-                            ><source
-                                srcset="
-                                    ./assets/uploads/about-image-3-349x96.jpg.webp 349w,
-                                    ./assets/uploads/about-image-3-768x211.jpg.webp 768w,
-                                    ./assets/uploads/about-image-3-1210x332.jpg.webp 1210w,
-                                    ./assets/uploads/about-image-3-1536x422.jpg.webp 1536w,
-                                    ./assets/uploads/about-image-3.jpg.webp 2220w
-                                "
-                                sizes="(max-width: 2220px) 100vw, 2220px"
-                                type="image/webp" />
-                            <img
-                                width="2220"
-                                height="610"
-                                src="./assets/uploads/about-image-3.jpg"
-                                alt="More images of the things we love."
-                                loading="lazy"
-                                srcset="
-                                    ./assets/uploads/about-image-3-349x96.jpg 349w,
-                                    ./assets/uploads/about-image-3-768x211.jpg 768w,
-                                    ./assets/uploads/about-image-3-1210x332.jpg 1210w,
-                                    ./assets/uploads/about-image-3-1536x422.jpg 1536w,
-                                    ./assets/uploads/about-image-3.jpg 2220w
-                                "
-                                sizes="(max-width: 2220px) 100vw, 2220px"
-                        /></picture>
+                        <img
+                            width="2220"
+                            height="610"
+                            src="./assets/images/about-image-3.jpg.webp"
+                            alt="More images of the things we love."
+                            loading="lazy"
+                            srcset="
+                                ./assets/images/about-image-3-349x96.jpg.webp 349w,
+                                ./assets/images/about-image-3-768x211.jpg.webp 768w,
+                                ./assets/images/about-image-3-1210x332.jpg.webp 1210w,
+                                ./assets/images/about-image-3-1536x422.jpg.webp 1536w,
+                                ./assets/images/about-image-3.jpg.webp 2220w
+                            "
+                            sizes="(max-width: 2220px) 100vw, 2220px"
+                        />
                     </div>
                 </div>
             </section>

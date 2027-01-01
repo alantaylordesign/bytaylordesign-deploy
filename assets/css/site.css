@@ -1702,8 +1702,7 @@ html[data-stickyheader] .navbar--banner {
     display: block;
 }
 
-.project-feature__image img,
-.project-feature__image picture {
+.project-feature__image img {
     display: block;
     height: 18.75rem;
     object-fit: contain;
@@ -1711,8 +1710,7 @@ html[data-stickyheader] .navbar--banner {
 }
 
 @media (min-width: 768px) {
-    .project-feature__image img,
-    .project-feature__image picture {
+    .project-feature__image img {
         height: 31.25rem;
     }
 }
@@ -1740,8 +1738,7 @@ html[data-stickyheader] .navbar--banner {
     width: var(--project-hero-image-width);
 }
 
-.project-hero__image img,
-.project-hero__image picture {
+.project-hero__image img {
     display: block;
     height: auto;
     width: 100%;
@@ -2136,11 +2133,11 @@ html[data-stickyheader] .navbar--banner {
 }
 
 .project-nav__entry--dak .project-nav__link::before {
-    background-image: url('../images/project-nav-dak.png');
+    background-image: url('../images/project-nav-dak.png.webp');
 }
 
 .project-nav__entry--piccolina .project-nav__link::before {
-    background-image: url('../images/project-nav-piccolina.png');
+    background-image: url('../images/project-nav-piccolina.png.webp');
 }
 
 .project-nav__entry--annecooperlaw .project-nav__link::before {
@@ -2227,8 +2224,7 @@ html[data-stickyheader] .navbar--banner {
     display: block;
 }
 
-.about__image img,
-.about__image picture {
+.about__image img {
     display: block;
     height: auto;
     width: 100%;
